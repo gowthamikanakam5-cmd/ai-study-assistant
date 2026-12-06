@@ -40,7 +40,7 @@ function App() {
 
       // Backend API కి Request పంపడం
       const response = await fetch(
-        "http://localhost:8000/api/chat",
+        "https://ai-study-assistant-qr8g.onrender.com/api/chat",
         {
           method: "POST",
 
